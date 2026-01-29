@@ -1,0 +1,115 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.wrapper {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.side-bar {
+  width: 20%;
+  height: 100vh;
+  color: #fff;
+  text-align: center;
+  background: linear-gradient(to right, #243949, #517fa4);
+}
+
+.side-bar h4 {
+  font-size: 22px;
+  margin: 20px 0;
+}
+
+.side-bar ul {
+  list-style: none;
+  padding-top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap:30px;
+  align-items: center;
+}
+
+.side-bar button {
+  font-size: 20px;
+  background: transparent;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.side-bar button:hover {
+  transform: scale(1.1);
+}
+
+.screen {
+  width: 80%;
+  background: linear-gradient(to top, #cfd9df, #e2ebf0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heading {
+  font-size: 24px;
+  margin: 20px 0;
+}
+
+.form {
+  width: 32%;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 10px; 
+}
+
+.form input {
+  width: 60%;
+  padding: 8px 10px;
+  font-size: 14px;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  outline: none;
+}
+
+.form input:focus {
+  border-color: #517fa4;
+}
+
+.gender-group {
+  justify-content: flex-start;
+}
+
+.gender-group label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-weight: normal;
+}
+
+.form button {
+  margin-top: 10px;
+  padding: 8px 24px;
+  font-size: 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  background: #243949;
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.form button:hover {
+  background: #517fa4;
+}
