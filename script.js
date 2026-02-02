@@ -5,50 +5,58 @@ let form = document.createElement("form");
 form.classList.add("form");
 
 screen.append(form);
+
+function createDelbtn(innerHTML) {
+  let box = document.createElement("div");
+  box.classList.add("box");
+
+  let del = document.createElement("button");
+  del.classList.add("delete-btn");
+  del.innerText = "Delete";
+
+  del.addEventListener("click", () => {
+    box.remove();
+  });
+  box.innerHTML = innerHTML;
+  box.append(del);
+
+  form.append(box);
+}
+
 options.forEach((option) => {
   option.addEventListener("click", () => {
     let type = option.dataset.type;
 
     if (type === "radio") {
-      let div = document.createElement("div");
-      div.classList.add("gender-group");
-      div.innerHTML = `Gender:
+      createDelbtn(`Gender:
     <label> <input type = "radio" name = "gender"> Male </label>
     <label> <input type = "radio"name = "gender" > Female </label>
-    <label> <input type = "radio" name = "gender"> Other</label> `;
+    <label> <input type = "radio" name = "gender"> Other</label> `);
       form.append(div);
     }
     if (type === "age") {
-      let age = document.createElement("div");
-      age.classList.add("age");
-      age.innerHTML = `Date of birth:
+      createDelbtn(`Date of birth:
           <input type = "date">
-          `;
+          `);
       form.append(age);
     }
 
     if (type === "email") {
-      let email = document.createElement("div");
-      email.classList.add("email");
-      email.innerHTML = `Email:
+      createDelbtn(`Email:
           <input type = "email" placeholder = "Enter email">
-          `;
+          `);
       form.append(email);
     }
     if (type === "input") {
-      let input = document.createElement("div");
-      input.classList.add("input");
-      input.innerHTML = `Username :
-          <input type = "text" placeholder = "  Username">`;
+      createDelbtn(`Username :
+          <input type = "text" placeholder = "  Username">`);
 
       form.append(input);
     }
     if (type === "number") {
-      let number = document.createElement("div");
-      number.classList.add("number");
-      number.innerHTML = `Phone no.:
+      createDelbtn(`Phone no.:
           <input type = "number" placeholder = "Enter Phone number">
-          `;
+          `);
       form.append(number);
     }
 
