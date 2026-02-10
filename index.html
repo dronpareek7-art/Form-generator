@@ -2,42 +2,31 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Form builder</title>
+    <title>FormCraft</title>
     <link rel="stylesheet" href="style.css" />
-    
   </head>
   <body>
-    <header class="navbar">
-      <div class="nav-left">
-        <span class="logo">FormCraft</span>
-      </div>
-
-      <div class="nav-right">
-        <button class="nav-btn">New Form</button>
-        <button class="nav-btn primary">Save Form</button>
-        <button class="nav-btn">My Forms</button>
-      </div>
-    </header>
-
-    <div class="wrapper">
-      <div class="side-bar">
-        <h4>HTML TAGS</h4>
-        <ul class="options">
-          <li><button data-type="input">Input</button></li>
-          <li><button data-type="radio">Gender</button></li>
-          <li><button data-type="email">E-mail</button></li>
-          <li><button data-type="number">Phone no.</button></li>
-          <li><button data-type="age">DOB</button></li>
-          <li><button data-type="button">Submit</button></li>
-        </ul>
-      </div>
-
-      <div class="screen">
-        <h4 class="heading">FORM MAKER</h4>
+    <div class="container">
+      <h1>Form Craft</h1>
+      <div class="buttons">
+        <button class="newbtn">New Form</button>
+        <button class="savebtn">Save Form</button>
+        <button class="showbtn" >My Forms</button>
       </div>
     </div>
+    <div class="wrapper">
+      <div class="left-side">
+        <h2>COMPONENTS</h2>
+      </div>
 
+      <div class="box">
+        <h2>Untitled Form</h2>
+        <div class="form-box"></div>
+      </div>
+
+      <div class="right-side"></div>
+    </div>
+ 
     <script src="script.js"></script>
   </body>
 </html>
